@@ -21,3 +21,6 @@ Assuming all the CD DSL has been imported from this project.
 2. Configure a CD configuration for this plugin
 3. Import the Jenkins job contained here
 4. Run the Jenkins job and show details in the CD release
+
+## For CloudBees SA EMEA team
+This has been set up on Guru CI (shared demos controller) and CD (Examples Library project)
