@@ -19,8 +19,14 @@ Assuming all the CD DSL has been imported from this project.
 
 1. Install the CloudBees CD plugin for Jenkins
 2. Configure a CD configuration for this plugin
-3. Import the Jenkins job contained [here](https://github.com/cloudbees-guru/cd-examples-library/blob/main/jenkins-jobs/pipeline-triggers-cd-release.xml)
-4. Run the Jenkins job and show details in the CD release
+3. Import the Jenkins job contained [here](https://github.com/cloudbees-guru/cd-examples-library/blob/main/jenkins-jobs/pipeline-triggers-cd-release.xml).  Call it "pipeline-triggers-cd-release" and put it in a folder called "cd-example-library"
+
+## How to use
+
+1. In Jenkins/CloudBees CI run the created job (e.g. /cd-example-library/job/pipeline-triggers-cd-release)
+2. In CloudBees CD open the release "Triggered by Jenkins" in the "Examples Library" project
+3. Show the automatically created Built Details view (by clicking on the Jenkins icon in the pipeline run line)
+4. Show the additional information created by "Get Build Details" by opening the stage summary view
 
 ## Screenshots
 
