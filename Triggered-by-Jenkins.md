@@ -24,7 +24,7 @@ Assuming all the CD DSL has been imported from this project.
 
 ## Screenshots
 
-![ciBuildDetails](wiki-images/triggered-by-jenkins-01.png)
+![ciBuildDetails](https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/triggered-by-jenkins-01.png)
 
 ## For CloudBees SA EMEA team
 This has been set up on Guru CI (shared demos controller) and CD (Examples Library project)
