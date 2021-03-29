@@ -22,5 +22,9 @@ Assuming all the CD DSL has been imported from this project.
 3. Import the Jenkins job contained [here](https://github.com/cloudbees-guru/cd-examples-library/blob/main/jenkins-jobs/pipeline-triggers-cd-release.xml)
 4. Run the Jenkins job and show details in the CD release
 
+## Screenshots
+
+![ciBuildDetails](wiki-images/triggered-by-jenkins-01.png)
+
 ## For CloudBees SA EMEA team
 This has been set up on Guru CI (shared demos controller) and CD (Examples Library project)
