@@ -19,7 +19,7 @@ Assuming all the CD DSL has been imported from this project.
 
 1. Install the CloudBees CD plugin for Jenkins
 2. Configure a CD configuration for this plugin
-3. Import the Jenkins job contained here
+3. Import the Jenkins job contained [here](https://github.com/cloudbees-guru/cd-examples-library/blob/main/jenkins-jobs/pipeline-triggers-cd-release.xml)
 4. Run the Jenkins job and show details in the CD release
 
 ## For CloudBees SA EMEA team
