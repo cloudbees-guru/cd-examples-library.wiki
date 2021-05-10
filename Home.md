@@ -12,6 +12,6 @@ To be done
 
 [Triggered by Jenkins](https://github.com/cloudbees-guru/cd-examples-library/wiki/Triggered-by-Jenkins)
 
-## Pipelines
+### Pipelines
 
 [SmokeTest](https://github.com/cloudbees-guru/cd-examples-library/wiki/smoketest)
