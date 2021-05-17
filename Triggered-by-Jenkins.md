@@ -1,5 +1,3 @@
-# Triggered by Jenkins example
-
 This examples shows a Jenkins/CloudBees CI job triggering a CloudBees CD/RO release.
 
 First created: 29th March 2021 (pcherry)
