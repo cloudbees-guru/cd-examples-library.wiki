@@ -1,5 +1,3 @@
-# Simple Release with 2 Applications
-
 This examples shows a simple release containing 2 applications in one release pipeline
 
 First created: 14th May 2021 (skures)
