@@ -20,5 +20,5 @@ In order to export the library follow these instructions:
    3. sudo tar -czvf examples-project-2021-06-10.tar.gz * (changing the date as appropriate)
 3. Download that tar file to your local machine
 4. Clone this repo locally
-5. Extract the tar file you created in step 2 and copy the files in to the local clone
+5. Extract the tar file you created in step 2 and copy the files in to the local clone at this location: cd-project-export/projects/Examples Library
 6. Commit your changes
