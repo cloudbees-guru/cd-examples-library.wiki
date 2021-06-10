@@ -14,3 +14,11 @@ In order to export the library follow these instructions:
    9. Include All Child Objects: true
    10. Include all Child Objects in a Single DSL File: false
    11. Child Object Types to Export to Separate DSL Files: <empty>
+2. SSH on to the CloudBees CD/RO server and run the following commands:
+   1. cd /tmp/exports (or the path you chose above)
+   2. cd projects
+   3. sudo tar -czvf examples-project-2021-06-10.tar.gz * (changing the date as appropriate)
+3. Download that tar file to your local machine
+4. Clone this repo locally
+5. Extract the tar file you created in step 2 and copy the files in to the local clone
+6. Commit your changes
