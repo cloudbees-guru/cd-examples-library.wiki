@@ -13,4 +13,4 @@ To import the library on your CloudBees CD/RO system, follow these steps:
    6. Relative path to DSL files: cd-project-export
    7. Overwrite mode: true
 
-The repo should be cloned locally, the DSL imported and the files cleaned up again (unless you unticked 'Delete directory after import'.  You should now have a new project in your system called 'Examples Library' with examples for you to explore.
+The repo should be cloned locally, the DSL imported and the files cleaned up again (unless you unticked 'Delete directory after import').  You should now have a project in your system called 'Examples Library' with examples for you to explore.  Enjoy!
