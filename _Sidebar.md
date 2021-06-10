@@ -1,7 +1,9 @@
-#### Instructions
+### Instructions
 
 - [Exporting the Library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Exporting-the-library)
 - [Importing the Library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Importing-the-library)
+
+### Examples Library
 
 #### Releases
 
@@ -11,3 +13,7 @@
 #### Pipelines
 
 - [SmokeTest](https://github.com/cloudbees-guru/cd-examples-library/wiki/smoketest)
+
+#### Procedures
+
+- [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
