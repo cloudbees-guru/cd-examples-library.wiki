@@ -4,7 +4,7 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 ## Instructions
 
-To be done
+[Importing the library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Importing-the-library)
 
 ## Examples Catalog
 
