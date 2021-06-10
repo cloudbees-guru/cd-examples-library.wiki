@@ -17,3 +17,7 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 ### Pipelines
 
 [SmokeTest](https://github.com/cloudbees-guru/cd-examples-library/wiki/smoketest)
+
+### Procedures
+
+[Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
