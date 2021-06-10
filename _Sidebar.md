@@ -1,6 +1,6 @@
 #### Instructions
 
-- To be created
+- [Importing the Library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Importing-the-library)
 
 #### Releases
 
