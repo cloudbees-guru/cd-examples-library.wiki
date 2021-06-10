@@ -1,5 +1,6 @@
 #### Instructions
 
+- [Exporting the Library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Exporting-the-library)
 - [Importing the Library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Importing-the-library)
 
 #### Releases
