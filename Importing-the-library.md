@@ -12,5 +12,11 @@ To import the library on your CloudBees CD/RO system, follow these steps:
    5. Checkout Directory: /tmp/import-examples-library (or a path of your choice)
    6. Relative path to DSL files: cd-project-export
    7. Overwrite mode: true
+   8. Delete directory after import: false
+3. Go to DevOps Essentials->Procedures and run the 'ReCreateAndPublishArtifact' procedure with the following values:
+   1. Upload from directory: /tmp/import-dsl-from-git (or the path you entered in step 2 above)
+   2. Upload filename: exampleapp.war
+   3. Artifact Group: examplegroup
+   4. Artifact Key: examplekey
 
-The repo should be cloned locally, the DSL imported and the files cleaned up again (unless you unticked 'Delete directory after import').  You should now have a project in your system called 'Examples Library' with examples for you to explore.  Enjoy!
+You should now have a project in your system called 'Examples Library' with examples for you to explore.  Enjoy!
