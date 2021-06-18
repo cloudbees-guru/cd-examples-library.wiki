@@ -20,3 +20,5 @@ To import the library on your CloudBees CD/RO system, follow these steps:
    4. Artifact Key: examplekey
 
 You should now have a project in your system called 'Examples Library' with examples for you to explore.  Enjoy!
+
+Note: Some of the examples will not run immediately because they contain steps that require plugin configs to be created.  A plugin config contains the endpoint/URL and credentials of a working system being integrated to (e.g. a working Jenkins/CloudBees CI, JIRA etc).  Please contact your CloudBees representatives to discuss getting these examples in to a working stage in your system.  There are other examples that don't require plugins and should run immediately upon importing.
