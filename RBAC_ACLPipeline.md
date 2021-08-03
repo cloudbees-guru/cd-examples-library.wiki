@@ -4,13 +4,16 @@ This pipeline is there to demonstrate RBAC capabilities of CD, specifically
 * Members of the group "Developers" cannot delete a certain stage.
 * Members of the group "Developers" cannot add additional stages to the pipeline (consequence of the above limitations)
 * Members of the group "Developers" can execute the whole release pipeline, but before the prod stage there is a mandatory approval.
+Note: By default, user "developer" is member of the group "Developers".
 
-# Option 1: Manual Setup
+# Option 1: Imported Setup
+Group and User should be imported automatically from GitHub.
+
+# Option 2: Manual Setup
 To work properly, this requires a group called "Developers" to exist and a user that is (only) member of that group. The group needs to be configured properly:
 1) Create Group "Developers"
 2) Navigate to Administration > Server > Choose "Session" > "Add Group", type/search "Developers" > Set to "Allow/Allow/Allow/Deny" and save.
-
-# Option 2: Imported Setup
+3) Add a user to that group.
 
 # How to use
 1) Create a new user and assign it to the group Developer.
