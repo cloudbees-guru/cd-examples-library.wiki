@@ -20,6 +20,8 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [SmokeTest](https://github.com/cloudbees-guru/cd-examples-library/wiki/smoketest)
 
+[RBAC_ACLPipeline](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline)
+
 ### Procedures
 
 [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
