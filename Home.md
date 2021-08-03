@@ -20,7 +20,7 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [SmokeTest](https://github.com/cloudbees-guru/cd-examples-library/wiki/smoketest)
 
-[RBAC_ACLPipeline](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline)
+[RBAC_ACLPipeline](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline) for RBAC/permission demos
 
 ### Procedures
 
