@@ -6,6 +6,8 @@ This pipeline is there to demonstrate RBAC capabilities of CD, specifically
 * Members of the group "Developers" can execute non-prod stages but cannot execute a prod stage.
 
 # Setup
-To work properly, this requires a group called "Developers" to exist and a user that is (only) member of that group.
+To work properly, this requires a group called "Developers" to exist and a user that is (only) member of that group. The group needs to be configured properly:
+1) Create Group "Developers"
+2) Navigate to Administration > Server > Choose "Session" > "Add Group", type/search "Developers" > Set to "Allow/Allow/Allow/Deny".
 
 # How to use
