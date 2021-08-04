@@ -1,10 +1,11 @@
 To import the library on your CloudBees CD/RO system, follow these steps:
 
-1. Go to DevOps Essentials->Platform Home page->Administration->Source Control and click 'Create Configuration'.  Enter the following details:
+1. Make sure git is installed on the CloudBees CD server (where the local agent resides), e.g. by running 'yum install git'.
+2. Go to DevOps Essentials->Platform Home page->Administration->Source Control and click 'Create Configuration'.  Enter the following details:
    1. SCM Type: Git
    2. Configuration name: Cloudbees
    3. Leave everything else empty and Save
-2. Go to the Service Catalog in CloudBees CD/RO and use the item called "Import DSL from Git" with the following values:
+3. Go to the Service Catalog in CloudBees CD/RO and use the item called "Import DSL from Git" with the following values:
    1. Git Plugin Configuration: CloudBees
    2. Git Repository: https://github.com/cloudbees-guru/cd-examples-library.git
    3. Repository Branch: main
@@ -13,7 +14,7 @@ To import the library on your CloudBees CD/RO system, follow these steps:
    6. Relative path to DSL files: cd-project-export
    7. Overwrite mode: true
    8. Delete directory after import: false
-3. Go to DevOps Essentials->Procedures and run the 'ReCreateAndPublishArtifact' procedure with the following values:
+4. Go to DevOps Essentials->Procedures and run the 'ReCreateAndPublishArtifact' procedure with the following values:
    1. Upload from directory: /tmp/import-dsl-from-git (or the path you entered in step 2 above)
    2. Upload filename: exampleapp.war
    3. Artifact Group: examplegroup
