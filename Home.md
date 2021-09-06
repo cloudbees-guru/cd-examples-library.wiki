@@ -22,6 +22,8 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [RBAC_ACLPipeline](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline) for RBAC/permission demos
 
+[REST API](https://github.com/cloudbees-guru/cd-examples-library/wiki/REST-API) for REST API demos
+
 ### Procedures
 
 [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
