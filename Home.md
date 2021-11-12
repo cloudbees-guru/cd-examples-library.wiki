@@ -20,9 +20,9 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [SmokeTest](https://github.com/cloudbees-guru/cd-examples-library/wiki/smoketest)
 
-[RBAC_ACLPipeline](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline) for RBAC/permission demos
+[RBAC/ACL Example](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline)
 
-[REST API](https://github.com/cloudbees-guru/cd-examples-library/wiki/REST-API) for REST API demos
+[REST API Example](https://github.com/cloudbees-guru/cd-examples-library/wiki/REST-API)
 
 ### Procedures
 
