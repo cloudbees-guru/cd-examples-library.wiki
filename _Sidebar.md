@@ -15,6 +15,7 @@
 - [SmokeTest](https://github.com/cloudbees-guru/cd-examples-library/wiki/smoketest)
 - [RBAC/ACL Example](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline)
 - [REST API Example](https://github.com/cloudbees-guru/cd-examples-library/wiki/REST-API)
+- [XML Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/XML-Examples)
 
 #### Procedures
 
