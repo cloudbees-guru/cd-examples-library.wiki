@@ -24,6 +24,8 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [REST API Example](https://github.com/cloudbees-guru/cd-examples-library/wiki/REST-API)
 
+[XML Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/XML-Examples)
+
 ### Procedures
 
 [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
