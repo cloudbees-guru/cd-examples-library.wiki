@@ -21,6 +21,7 @@ For CD/RO versions up to 10.2.x:
    8. Delete directory after import: false
 
 For CD/RO versions 10.3+, until EC-DslDeploy supports plugin configs in 10.3 the repo must be manually cloned locally:
+
 2. Use git locally on the CD/RO server to clone the repo to a local directory, for example:
    1. cd /tmp
    2. git clone https://github.com/cloudbees-guru/cd-examples-library.git cd-examples-library
@@ -33,6 +34,7 @@ For CD/RO versions 10.3+, until EC-DslDeploy supports plugin configs in 10.3 the
    6. Additional DSL Arguements: <empty>
 
 Step 4 applies to all versions of CD/RO:
+
 4. Go to DevOps Essentials->Procedures and run the 'ReCreateAndPublishArtifact' procedure with the following values:
    1. Upload from directory: /tmp/import-dsl-from-git (or the path you used in step 2 above)
    2. Upload filename: exampleapp.war
