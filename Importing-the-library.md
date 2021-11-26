@@ -2,7 +2,7 @@ To import the library on your CloudBees CD/RO system, follow these steps:
 
 1. Make sure git is installed on the CloudBees CD/RO server (where the local agent resides), e.g. by running 'yum install git'.
 2. The steps for cloning the repo locally depend on the CD/RO version
-   1.  For CD/RO versions up to 10.2.x:
+   1. For CD/RO versions up to 10.2.x:
       1. Go to DevOps Essentials->Platform Home page->Administration->Source Control and click 'Create Configuration'.  Enter the following details:
          1. SCM Type: Git
          2. Configuration name: Cloudbees
