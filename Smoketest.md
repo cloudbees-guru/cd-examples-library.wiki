@@ -6,8 +6,8 @@ First created: 10th May 2021 (pcherry)
 Last update: 10th May 2021 (pcherry)
 * as above
 
-Last tested date: 10th May 2021 (pcherry)
-* as above
+Last tested date: 26th Nov 2021 (pcherry)
+* CloudBees CD version: 10.3.2.151906
 
 ## Setup
 
