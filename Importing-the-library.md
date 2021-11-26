@@ -11,7 +11,7 @@ To import the library on your CloudBees CD/RO system, follow these steps:
       1. Use git locally on the CD/RO server to clone the repo to a local directory, for example:
          1. cd /tmp
          2. git clone https://github.com/cloudbees-guru/cd-examples-library.git cd-examples-library
-3. Go to the Service Catalog in CloudBees CD/RO and use the item called "Import DSL from Git" with the following values:
+3. Go to the Service Catalog in CloudBees CD/RO and use the item called "Import DSL from Git" (for CD/RO 10.3+ use "Import DSL" instead) with the following values:
    1. Git Plugin Configuration: CloudBees
    2. Git Repository: https://github.com/cloudbees-guru/cd-examples-library.git
    3. Repository Branch: main
