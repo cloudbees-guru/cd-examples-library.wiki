@@ -8,6 +8,8 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [Importing the library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Importing-the-library)
 
+[Preview & Example Demo System Upgrade Procedure Recording](https://drive.google.com/file/d/1eKsnV5ZCDRCJ9F95n46SswC26qThDvH9/view?usp=sharing)
+
 ## Examples Catalog
 
 ### Releases
