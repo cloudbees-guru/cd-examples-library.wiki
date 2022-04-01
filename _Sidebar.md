@@ -2,7 +2,7 @@
 
 - [Exporting the Library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Exporting-the-library)
 - [Importing the Library](https://github.com/cloudbees-guru/cd-examples-library/wiki/Importing-the-library)
-
+- [Preview & Example Demo System Upgrade Procedure (Recording)] (https://drive.google.com/file/d/1eKsnV5ZCDRCJ9F95n46SswC26qThDvH9/view?usp=sharing)
 ### Examples Library
 
 #### Releases
