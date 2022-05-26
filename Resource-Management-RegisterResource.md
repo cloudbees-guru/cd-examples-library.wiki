@@ -1,4 +1,4 @@
-This SSC and its associated Procedure allows a user without full permissions to create resources and add an ACL entry to the resource associated an existing or new group.
+### This SSC and its associated Procedure allows a user without full permissions to create resources and add an ACL entry to the resource associated an existing or new group.
 
 [[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-1.png]]
 
