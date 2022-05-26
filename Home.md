@@ -32,9 +32,9 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
 
-[Create Restricted Resource](https://github.com/cloudbees-guru/cd-examples-library/wiki/Create Restricted Resource)
+[Create Restricted Resource](https://github.com/cloudbees-guru/cd-examples-library/wiki/Create-Restricted-Resource)
 
 
 ### Self Service Catalogs
 
-[Resource Management RegisterResource](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
+[Resource Management RegisterResource](https://github.com/cloudbees-guru/cd-examples-library/wiki/Resource-Management-RegisterResource)
