@@ -2,6 +2,8 @@
 
 [[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-1.png]]
 
+### Parameters explained
+
 Parameter | Description | Default
 --- | --- | ---
 `Resource Name` | Name of the resource to be created, this is validated to ensure the resource does not already exists | `none`
