@@ -36,4 +36,4 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 ### Self Service Catalogs
 
-[Resource Management-RegisterResource](https://github.com/cloudbees-guru/cd-examples-library/tree/main/cd-project-export/projects/Examples%20Library/catalogs/ResourceManagement/catalogItems/RegisterResource)] (https://github.com/cloudbees-guru/cd-examples-library/tree/main/cd-project-export/projects/Examples%20Library/catalogs/ResourceManagement)
+[Resource Management-RegisterResource](https://github.com/cloudbees-guru/cd-examples-library/tree/main/cd-project-export/projects/Examples%20Library/catalogs/ResourceManagement/catalogItems/RegisterResource)] 
