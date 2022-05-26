@@ -1,1 +1,3 @@
-[[[/images/path/to/image.ext](https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-1.png)|ALT TEXT]]
+
+
+[[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-1.png]]
