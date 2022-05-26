@@ -37,4 +37,4 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 ### Self Service Catalogs
 
-[Resource Management-RegisterResource](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
+[Resource Management RegisterResource](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
