@@ -19,4 +19,6 @@ Parameter | Description | Default
 ### We can see options available for registering
 
 [[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-2.png]]
+
+### If create a new group is selected, an additional text entry is displayed, this is validated to ensure the group does not exist 
 [[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-3.png]]
