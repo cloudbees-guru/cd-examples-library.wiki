@@ -1,1 +1,1 @@
-v
+[[/images/path/to/image.ext|ALT TEXT]]
