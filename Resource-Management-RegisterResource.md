@@ -6,7 +6,7 @@ Parameter | Description | Default
 --- | --- | ---
 `Resource Name` | Name of the resource to be created, this is validated to ensure the resource does not already exists | `none`
 `Zone name to create the resource` | The list is populated with current zones visible to the user  | `"default"`
-`Register with existing or new group` | Once the resource is created, an ACL entry is added to the resource so the requester can configure the resource, options are existing, new, don't register | | `none`
+`Register with existing or new group` | Once the resource is created, an ACL entry is added to the resource so the requester can configure the resource, options are existing, new, don't register | `none`
 
 
 
