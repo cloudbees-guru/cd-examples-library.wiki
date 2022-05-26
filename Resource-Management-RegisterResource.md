@@ -15,5 +15,8 @@ Parameter | Description | Default
 `Default Workspace` | Optionally supply pool name to associate, the list is populated with current pools visible to the user | `none`
 `Default Workspace` | Optionally supply pool name to associate, the list is populated with current pools visible to the user | `none`
 
+
+we can see options available for registering
+
 [[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-2.png]]
 [[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-3.png]]
