@@ -9,6 +9,7 @@ Parameter | Description | Default
 `Register with existing or new group` | Once the resource is created, an ACL entry is added to the resource so the requester can configure the resource, options are existing, new, don't register | `none`
 `Agent Host Name` | The actual hostname that the resource can be connected to, this is optional as at the time of creation this information may not be known  | `none`
 `HostType` | `Depending on the licence used with CD, the appropriate HostType must be set, if set incorrectly the creation of the resource will fail` | `"REGISTERED"`
+`Default Workspace` | Optionally supply workspace name, the list is populated with current workspaces visible to the user | `none`
 
 
 [[https://github.com/cloudbees-guru/cd-examples-library/blob/main/wiki-images/resource-man-2.png]]
