@@ -4,7 +4,7 @@
 
 Parameter | Description | Default
 --- | --- | ---
-`domainName` | domain name for the installation | `cje.example.com`
+`Resource Name` | Name of the resource to be created, this is validated to ensure the resource does not already exists | `none`
 `ssl.certificate.location` | if certificates are used can be at the loadbalancer ("lb") or at the ingress ("ingress")  | `"none"`
 `ssl.certificate.secretName` | kubernetes secret name containing the certificate. The secret needs to be created manually | `cje.example.com`
 `ssl.redirection` | if certificates are not used its lilely you will want to disable ssl redirection | `true`
