@@ -22,3 +22,4 @@
 #### Procedures
 
 - [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
+- [Create Restricted Resource](https://github.com/cloudbees-guru/cd-examples-library/wiki/Create-Restricted-Resource)
