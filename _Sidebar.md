@@ -16,6 +16,8 @@
 - [RBAC/ACL Example](https://github.com/cloudbees-guru/cd-examples-library/wiki/RBAC_ACLPipeline)
 - [REST API Example](https://github.com/cloudbees-guru/cd-examples-library/wiki/REST-API)
 - [XML Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/XML-Examples)
+- [JIRA Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/Jira-Examples)
+- [Nexus Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/Nexus-Examples)
 
 #### Procedures
 
