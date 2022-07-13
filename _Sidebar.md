@@ -18,6 +18,7 @@
 - [XML Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/XML-Examples)
 - [JIRA Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/Jira-Examples)
 - [Nexus Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/Nexus-Examples)
+- [Git Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/Git-Examples)
 
 #### Procedures
 
