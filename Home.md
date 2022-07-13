@@ -30,6 +30,8 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [Nexus-Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/Nexus-Examples)
 
+[Git Examples](https://github.com/cloudbees-guru/cd-examples-library/wiki/Git-Examples)
+
 ### Procedures
 
 [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
