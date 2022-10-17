@@ -19,7 +19,7 @@ Option 1 - using Out Of The Box Service Catalog item
 2. SSH on to the CloudBees CD/RO server and run the following commands:
    1. cd /tmp/exports (or the path you chose above)
    2. cd projects/Examples Library/
-   3. sudo tar -czvf examples-project-2021-06-10.tar.gz * (changing the date as appropriate)
+   3. sudo tar -czvf $(date +"examples-project-%Y-%m-%d").tar.gz *
 3. Download that tar file to your local machine
 4. Clone this repo locally
 5. Extract the tar file you created in step 2 and copy the files in to the local clone at this location: cd-project-export/projects/Examples Library
