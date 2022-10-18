@@ -34,6 +34,8 @@ This repo contains the exported code for CloudBees CD/RO Examples.
 
 [Blue Green Deployments](https://github.com/cloudbees-guru/cd-examples-library/wiki/Blue-Green-Deployments)
 
+[Conditional Tasks](https://github.com/cloudbees-guru/cd-examples-library/wiki/Conditional-Tasks)
+
 ### Procedures
 
 [Pull Docker image](https://github.com/cloudbees-guru/cd-examples-library/wiki/Pull-Docker-image)
