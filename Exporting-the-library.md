@@ -12,10 +12,11 @@ Option 1 - using Out Of The Box Service Catalog item
    5. Suppress Nulls: true
    6. Suppress Defaults: true
    7. Suppress Parent: false
-   8. Include ACLs: false
-   9. Include All Child Objects: true
-   10. Include all Child Objects in a Single DSL File: false
-   11. Child Object Types to Export to Separate DSL Files: <empty>
+   8. Include ACLs: true
+   9. Export ACLs to Separate DSL files: true
+   10. Include All Child Objects: true
+   11. Include all Child Objects in a Single DSL File: false
+   12. Child Object Types to Export to Separate DSL Files: <empty>
 2. SSH on to the CloudBees CD/RO server and run the following commands:
    1. cd /tmp/exports (or the path you chose above)
    2. cd projects/Examples Library/
