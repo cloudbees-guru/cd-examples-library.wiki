@@ -6,10 +6,11 @@ Steps 2 and 3 vary depending on the CD/RO version being used.
 
 For CD/RO versions up to 10.2.x:
 
-2. Go to DevOps Essentials->Platform Home page->Administration->Source Control and click 'Create Configuration'.  Enter the following details:
-   1. SCM Type: Git
+2. Go to DevOps Essentials / Plugin Management / Plugin Configuration and click 'Add Plugin Configuration'.  Enter the following details:
+   1. Plugin: Git
    2. Configuration name: Cloudbees
-   3. Leave everything else empty and Save
+   3. Put some dummy credentials in
+   4. Leave everything else empty and Save
 3. Go to the Service Catalog in CloudBees CD/RO and use the item called "Import DSL from Git" with the following values:
    1. Git Plugin Configuration: CloudBees
    2. Git Repository: https://github.com/cloudbees-guru/cd-examples-library.git
@@ -19,22 +20,6 @@ For CD/RO versions up to 10.2.x:
    6. Relative path to DSL files: cd-project-export
    7. Overwrite mode: true
    8. Delete directory after import: false
-
-For CD/RO versions 10.3+, until EC-DslDeploy supports plugin configs in 10.3 the repo must be manually cloned locally:
-
-2. Use git locally on the CD/RO server to clone the repo to a local directory, for example:
-   1. cd /tmp
-   2. git clone https://github.com/cloudbees-guru/cd-examples-library.git cd-examples-library
-3. Go to the Service Catalog in CloudBees CD/RO and use the item called "Import DSL" with the following values:
-   1. Resource Name: local
-   2. Directory Path /tmp/cd-examples-library/cd-project-export (or similar depending on where you cloned the repo to)
-   3. Overwrite: true
-   4. Ignore Failed: false
-   5. Local Mode: false
-   6. Additional DSL Arguements: <empty>
-
-Step 4 applies to all versions of CD/RO:
-
 4. Go to DevOps Essentials->Procedures and run the 'ReCreateAndPublishArtifact' procedure with the following values:
    1. Upload from directory: /tmp/import-dsl-from-git (or the path you used in step 2 above)
    2. Upload filename: exampleapp.war
