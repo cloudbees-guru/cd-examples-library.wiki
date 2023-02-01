@@ -32,5 +32,5 @@ Option 2 - using the "Export Examples Library" Service Catalog item
 2. In the job report, go to Properties and copy the value shown for "zip_location"
 3. Paste the above value into your browser and save the file
 4. Clone this repo locally
-5. Extract the tar file you downloaded in step 3 and copy the files in to the local clone at this location: cd-project-export/projects/Examples Library
+5. Extract the tar file you downloaded in step 3 and copy the files in to the local clone at this location: cd-project-export/projects/Examples Library (`tar -xf examples-library-....tar.gz`)
 6. Commit your changes
